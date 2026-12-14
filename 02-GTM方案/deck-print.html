@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>OpenRun Pro 2S 上市 GTM 方案</title>
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #16212b; }
+  .slide {
+    width: 13.333in; height: 7.5in; padding: 0.55in 0.7in 0.5in;
+    page-break-after: always; position: relative; overflow: hidden;
+    display: flex; flex-direction: column; background: #fff; justify-content: center;
+  }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { font-size: 11px; letter-spacing: 2px; color: #e2452f; font-weight: 700; text-transform: uppercase; }
+  h1 { font-size: 40px; line-height: 1.2; margin: 6px 0 10px; letter-spacing: -0.5px; }
+  h2 { font-size: 33px; margin: 4px 0 22px; letter-spacing: -0.3px; }
+  h2 .idx { color: #c6cfd6; margin-right: 10px; font-weight: 700; }
+  p, li, td, th { font-size: 16px; line-height: 1.68; }
+  .lead { font-size: 17px; color: #33424e; margin-bottom: 16px; max-width: 92%; }
+  b, strong { color: #b5351f; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #eef2f5; text-align: left; font-weight: 600; font-size: 14px; }
+  td, th { border-bottom: 1px solid #dbe2e7; padding: 10px 10px; vertical-align: top; font-size: 14.5px; }
+  tr:last-child td { border-bottom: none; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .ctr { text-align: center; }
+  .foot { position: absolute; left: 0.7in; right: 0.7in; bottom: 0.28in;
+          font-size: 10px; color: #93a1ab; display: flex; justify-content: space-between;
+          border-top: 1px solid #e6ebee; padding-top: 6px; }
+  .cover { background: #16212b; color: #fff; }
+  .cover .kicker { color: #ff7a5f; }
+  .cover h1 { font-size: 62px; color: #fff; margin: 12px 0 18px; }
+  .cover .sub { font-size: 20px; color: #b9c6cf; line-height: 1.7; }
+  .cover .meta { margin-top: 34px; font-size: 14px; color: #7f909b; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 6px 0 18px; }
+  .card { border: 1px solid #dbe2e7; border-radius: 4px; padding: 14px 16px; }
+  .card .k { font-size: 26px; font-weight: 700; color: #16212b; }
+  .card .t { font-size: 12px; color: #7c8b96; margin-top: 2px; }
+  .steps { counter-reset: s; }
+  .step { display: flex; gap: 14px; margin-bottom: 14px; align-items: flex-start; }
+  .step .n { flex: 0 0 30px; height: 30px; border-radius: 50%; background: #16212b; color: #fff;
+             display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+  .step .txt { font-size: 15.5px; line-height: 1.62; }
+  .quote { background: #f5f8fa; border-left: 5px solid #e2452f; padding: 20px 24px; font-size: 19px;
+           line-height: 1.7; margin: 10px 0 18px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .box { border: 1px solid #dbe2e7; border-radius: 4px; padding: 14px 16px; }
+  .box h3 { font-size: 15px; margin-bottom: 8px; }
+  .box li { font-size: 13.5px; margin-left: 16px; }
+  .bar { height: 12px; background: #e9eef1; border-radius: 6px; overflow: hidden; margin-top: 4px; }
+  .bar > i { display: block; height: 100%; background: #2f6f8f; }
+  .pill { display: inline-block; font-size: 11px; background: #16212b; color: #fff; padding: 2px 8px; border-radius: 10px; }
+  .p0 { background: #e2452f; } .p1 { background: #2f6f8f; } .p2 { background: #8a99a3; }
+  ul.tight li { margin: 4px 0 4px 18px; font-size: 15px; }
+</style>
+</head>
+<body>
+
+<!-- 01 封面 -->
+<section class="slide cover">
+  <div class="kicker">GTM Proposal · 2027 春季</div>
+  <h1>韶音 OpenRun Pro 2S<br>上市 GTM 方案</h1>
+  <div class="sub">从「更专业的骨传导」，到「汗里跑过的那 12 小时」<br>
+    12 周执行节奏 · 50 万预算 · 单一核心人群切口</div>
+  <div class="meta">标的：OpenRun Pro 2S（S822）｜骨传导 + 杜比音效 + 运动节拍器 · IP57 · 12 小时续航<br>
+    方案性质：基于公开信息的独立推演，非官方策略</div>
+</section>
+
+<!-- 02 一页结论 -->
+<section class="slide">
+  <div class="kicker">Executive Summary</div>
+  <h2><span class="idx">02</span>三句话讲完这个方案</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><div class="txt">
+      <b>不比参数，比场景。</b>1298 元的 2S 对上 999 元（到手 649）的小米开放式 Pro 和 1299 元的 FreeClip 2，
+      参数表没有胜算；能赢的是「跑起来不掉、汗里不坏、听得见车」这三件当场可验证的事。</div></div>
+    <div class="step"><div class="n">2</div><div class="txt">
+      <b>把钱压在「能看见汗」的内容上。</b>50 万里 38% 给内容与 KOL，但要求所有产出都是跑步中真实佩戴，
+      不做摆拍开箱。内容母题统一为「第 8 公里」。</div></div>
+    <div class="step"><div class="n">3</div><div class="txt">
+      <b>用校园和跑团做信任，不做销量。</b>线下只承担 10% 的销量，却要提供 60% 的口碑素材与
+      全部「失败案例」的纠错来源。校园价格意愿中位数 900 元，与 1298 元的差距就是它不该背 KPI 的理由。</div></div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="k">12 周</div><div class="t">从蓄水到复盘，含 3 次大促节点</div></div>
+    <div class="card"><div class="k">50 万</div><div class="t">6 个科目，最重一项 38% 给内容</div></div>
+    <div class="card"><div class="k">6.4</div><div class="t">目标投放 ROI（GMV 320 万）</div></div>
+  </div>
+  <div class="foot"><span>OpenRun Pro 2S · GTM 方案</span><span>02 / 15</span></div>
+</section>
+
+<!-- 03 市场背景 -->
+<section class="slide">
+  <div class="kicker">Market Context</div>
+  <h2><span class="idx">03</span>品类已经分层，混战在 999–1299</h2>
+  <div class="cols">
+    <div>
+      <ul class="tight">
+        <li>开放式从「不入耳的妥协」变成独立品类：骨传导、耳夹、挂耳三条技术路线并行，价格从 200 元铺到 1500 元。</li>
+        <li><b>999–1299 元是旗舰混战区</b>：2S（1298）、FreeClip 2（1299）、小米 Pro（999／到手 649）全部挤在这一带。</li>
+        <li><b>600–800 元是走量区</b>：韶音 OpenRun Air 2（798）、OpenDots Air（997），是学生与轻用户的入口。</li>
+        <li>购买理由已从「保护听力」迁移到「运动时能听见环境」——韶音的原生优势，也是最容易被抄的表述。</li>
+      </ul>
+    </div>
+    <div>
+      <div class="box" style="margin-bottom:14px">
+        <h3>最危险的变化：耳夹式在偷走使用时长</h3>
+        <p style="font-size:13.5px">FreeClip 系列用「日常可戴」吃掉了大量原本属于运动耳机的时长。2S 的对手不只是同类产品，
+        而是「一副耳夹戴一整天」的习惯——运动线被迫和「全天佩戴」竞争耳朵。</p>
+      </div>
+      <div class="box">
+        <h3>对方案的直接约束</h3>
+        <p style="font-size:13.5px">① 不能靠参数赢；② 不能靠降价赢；③ 必须在「运动那 1 小时」里做出别人做不到的证据。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>数据来源：品牌官网与电商页、IT 之家上市报道</span><span>03 / 15</span></div>
+</section>
+
+<!-- 04 人群 -->
+<section class="slide">
+  <div class="kicker">Target Audience</div>
+  <h2><span class="idx">04</span>四层人群，只有一层值得押注</h2>
+  <table>
+    <tr><th style="width:11%">分层</th><th style="width:30%">画像</th><th style="width:33%">要完成的任务（JTBD）</th><th>对应卖点</th></tr>
+    <tr><td><b>核心</b></td><td>25–35 岁城市跑者，周跑 15–30km，一年 1–2 场半马</td>
+        <td>跑到 8km 之后耳机别掉、别堵耳道、能听见后方来车</td><td>稳固 + 开放 + 12h 续航</td></tr>
+    <tr><td>次核心</td><td>骑行 / 健身人群，戴眼镜比例高</td><td>戴眼镜不夹、暴汗不滑、通话别被风吃掉</td><td>后挂结构 + IP57（通话是短板）</td></tr>
+    <tr><td>机会</td><td>大学生（体测、校园夜跑）</td><td>便宜、耐造、别怕下雨</td><td>由 Air 2 承接，2S 只做向往款</td></tr>
+    <tr><td style="color:#93a1ab">排除</td><td style="color:#93a1ab">通勤办公为主、追求音质与降噪</td><td style="color:#93a1ab">需要隔音与低频</td><td style="color:#93a1ab">不争取，硬打必输</td></tr>
+  </table>
+  <div class="quote" style="margin-top:22px;font-size:18px">
+    一句话人群定义：<b>愿意为「跑得更安心」多付 300 元的人。</b>
+  </div>
+  <div class="foot"><span>依据：P5 五份访谈的需求分层 + P1 评论主题分布</span><span>04 / 15</span></div>
+</section>
+
+<!-- 05 竞争格局 -->
+<section class="slide">
+  <div class="kicker">Competitive Landscape</div>
+  <h2><span class="idx">05</span>被上下夹住的价格空间</h2>
+  <table>
+    <tr><th style="width:20%">价格带</th><th style="width:42%">产品（日常价）</th><th>该带的话语权</th></tr>
+    <tr><td>1299–1499</td><td>FreeClip 2（1299）、<b>2S（1298）</b>、OpenDots 2（1517）</td><td>混战，只能靠场景与人群切分</td></tr>
+    <tr><td>999–1298</td><td>小米开放式 Pro（999／到手 649）、AirPods 4（999）</td><td>价格与生态的绞肉机</td></tr>
+    <tr><td>600–900</td><td>OpenRun Air 2（798）、OpenDots Air（997）</td><td>韶音走量区，必须守住</td></tr>
+    <tr><td>599 以下</td><td>白牌骨传导</td><td>不参与，只做防御性比价话术</td></tr>
+  </table>
+  <div class="box" style="margin-top:20px;border-left:5px solid #e2452f">
+    <p style="font-size:16px">唯一没被占的位置：<b>1298 元里唯一敢承诺「汗里不坏」的那一款</b>。
+    用 IP57 + 12 小时把「耐用」做成这个价位的独占承诺——因为竞品要么没这个等级（小米 IP54、AirPods 4 IP54），
+    要么不把这个当主张（FreeClip 2 有 IP57，但它的叙事是舒适与时尚）。</p>
+  </div>
+  <div class="foot"><span>数据来源：韶音京东旗舰店、华为商城、小米商城、Apple 官网</span><span>05 / 15</span></div>
+</section>
+
+<!-- 06 卖点解构 -->
+<section class="slide">
+  <div class="kicker">Product Story</div>
+  <h2><span class="idx">06</span>把参数翻译成用户能感知的版本</h2>
+  <table>
+    <tr><th style="width:17%">卖点</th><th style="width:26%">官方表述</th><th style="width:27%">用户能感知的版本</th><th>证据形式</th></tr>
+    <tr><td>DualPitch 双单元</td><td>骨传导 + 气传导 18×11mm 低频单元</td><td>「骨传导终于有鼓点了」</td><td>与 OpenRun Pro 2 同曲目 A/B 对比</td></tr>
+    <tr><td>杜比音效</td><td>支持杜比音效</td><td>「看剧、听播客不闷」</td><td>影音场景短视频</td></tr>
+    <tr><td>运动节拍器</td><td>内置节拍器</td><td>「步频能跟着调」</td><td>跑步手表 + 耳机同步画面</td></tr>
+    <tr><td>IP57 + 12h</td><td>防尘防水、12 小时续航</td><td>「下雨照跑，一周充一次」</td><td>淋水实测、7 天不充电挑战</td></tr>
+    <tr><td>实体按键</td><td>机械按键</td><td>「手上有汗也能切歌」</td><td>一手水一手按键的特写</td></tr>
+  </table>
+  <p style="margin-top:18px;font-size:15.5px">
+    <b>取舍：</b>音质不做主诉求——横向打不过 AirPods 4（4.0）与小米 Pro（3.8）的堆料，只做「比上一代好」的纵向对比，
+    并把低频的讨论引向「运动时够不够燃」而不是「解析力」。</p>
+  <div class="foot"><span>参数来源：韶音官网 OpenRun Pro 2 / 2S 产品页</span><span>06 / 15</span></div>
+</section>
+
+<!-- 07 定位 -->
+<section class="slide">
+  <div class="kicker">Positioning</div>
+  <h2><span class="idx">07</span>定位声明</h2>
+  <div class="quote">
+    对<b>每周跑三次、准备跑半马</b>的人，<b>OpenRun Pro 2S</b> 是<b>唯一在 1298 元价位承诺「汗里不坏、跑完不掉、听得到车」的旗舰开放式耳机</b>——
+    因为它是骨传导 + IP57 + 12 小时续航的组合，而不是把耳夹做小、把低频调厚。
+  </div>
+  <p style="font-size:15px;color:#5b6a76;margin-bottom:12px">三个支撑必须同时成立，缺一个定位就退化为广告语：</p>
+  <table>
+    <tr><th style="width:26%">支撑</th><th>证据要求</th><th style="width:22%">由谁提供</th></tr>
+    <tr><td>IP57 真的能淋</td><td>可复现的淋水视频，至少 3 个第三方拍摄版本</td><td>跑团现场 + KOL 素人</td></tr>
+    <tr><td>12 小时不是吹的</td><td>7 天不充电挑战，全程记录电量曲线</td><td>核心 KOL 连续记录</td></tr>
+    <tr><td>跑起来真不掉</td><td>间歇跑、摇头、蹲起三组动作的连续长镜头（不剪辑）</td><td>校园快闪 + 跑团</td></tr>
+  </table>
+  <div class="foot"><span>定位避让：不与 FreeClip 2 争「舒适」，不与小米争「性价比」</span><span>07 / 15</span></div>
+</section>
+
+<!-- 08 价格 -->
+<section class="slide">
+  <div class="kicker">Pricing</div>
+  <h2><span class="idx">08</span>守住 1298，用赠品换转化</h2>
+  <div class="cols">
+    <div>
+      <ul class="tight">
+        <li><b>上市价 1298 元</b>，首销 14 天券后 1198 元。</li>
+        <li><b>绝不破 1098</b>：这是 OpenRun Pro 2 的渠道价，破线即自我蚕食，也让 Air 2（798）失去梯度。</li>
+        <li><b>赠品优先于降价</b>：一年意外险 + 运动臂包（成本约 45 元/套），比直降 100 元更保价。</li>
+        <li><b>学生通道</b>：凭学生证 +150 元配件券，不降整机价，把价格权留在渠道。</li>
+        <li><b>大促口径</b>：年货节最多 1198，不参与跨店满减叠券。</li>
+      </ul>
+    </div>
+    <div>
+      <div class="box">
+        <h3>价格阶梯（30 天监控结论）</h3>
+        <p style="font-size:13px;color:#7c8b96;margin-bottom:10px">2S 促销低点 1148｜FreeClip 2 低点 1219｜Air 2 低点 738｜小米低点 649</p>
+        <div style="font-size:13px">2S 促销下限<span class="pill" style="float:right">1148</span><div class="bar"><i style="width:88%"></i></div></div>
+        <div style="margin-top:10px;font-size:13px">FreeClip 2 低点<span class="pill" style="float:right">1219</span><div class="bar"><i style="width:94%"></i></div></div>
+        <div style="margin-top:10px;font-size:13px">Air 2 低点<span class="pill" style="float:right">738</span><div class="bar"><i style="width:57%"></i></div></div>
+        <div style="margin-top:10px;font-size:13px">小米低点<span class="pill" style="float:right">649</span><div class="bar"><i style="width:50%;background:#f0a02a"></i></div></div>
+        <p style="font-size:12.5px;color:#7c8b96;margin-top:12px">空档 410 元：2S 与 Air 2 之间没有产品，这是梯度风险，不是机会。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>依据：P4 价格监控（示例数据）+ 渠道公开价</span><span>08 / 15</span></div>
+</section>
+
+<!-- 09 渠道 -->
+<section class="slide">
+  <div class="kicker">Channel</div>
+  <h2><span class="idx">09</span>线上负责被看见，线下负责被相信</h2>
+  <table>
+    <tr><th style="width:18%">渠道</th><th style="width:16%">销量占比目标</th><th>打法</th></tr>
+    <tr><td>京东自营</td><td class="ctr">45%</td><td>首发独家 48 小时；站内词包「骨传导 跑步」；前 100 条评价专项运营</td></tr>
+    <tr><td>天猫旗舰</td><td class="ctr">25%</td><td>会员日、跑者人群包、直播切片复用</td></tr>
+    <tr><td>抖音</td><td class="ctr">20%</td><td>千川投跑步/骑行兴趣人群；直播间做淋水实测，不做口播比价</td></tr>
+    <tr><td>跑团 + 校园</td><td class="ctr">10%</td><td>试戴为主，现场扫码下单可核销赠品；每场留 1 条素材 + 10 份问卷</td></tr>
+  </table>
+  <div class="cols" style="margin-top:20px">
+    <div class="box"><h3>为什么不进 3C 卖场</h3><p style="font-size:13.5px">开放式耳机必须戴上去跑两步才能感知差异，卖场动线是「站着看」，转化不了这个体验，租金还贵。</p></div>
+    <div class="box"><h3>线下考核什么</h3><p style="font-size:13.5px">不考核单场 GMV，考核「有效试戴人数」与「素材条数」。这两项才决定线上内容能不能打。</p></div>
+  </div>
+  <div class="foot"><span>与 P6 校园快闪复盘一致：线下是素材工厂，不是收银台</span><span>09 / 15</span></div>
+</section>
+
+<!-- 10 内容 -->
+<section class="slide">
+  <div class="kicker">Content &amp; Communication</div>
+  <h2><span class="idx">10</span>内容母题只有一个：第 8 公里</h2>
+  <div class="cols">
+    <div>
+      <div class="box" style="margin-bottom:14px">
+        <h3>KOL 矩阵（60 位）</h3>
+        <ul class="tight">
+          <li>头部跑者 2 位：真实配速、真实课表，不做口播念稿</li>
+          <li>腰部 8 位：骑行、健身、眼镜党，各拍各的场景</li>
+          <li>素人种子 50 位：寄样换真实长文，不干预负面表述</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>为什么是「第 8 公里」</h3>
+        <p style="font-size:13.5px">那是汗最多、最容易掉、最需要听见车的时刻。所有内容都在这个时间点取景，
+        观众一眼能判断真假。</p>
+      </div>
+    </div>
+    <div>
+      <div class="box" style="margin-bottom:14px">
+        <h3>三条必拍镜头</h3>
+        <ul class="tight">
+          <li>淋水后正常播放（一镜到底，不切）</li>
+          <li>湿手按键切歌（特写，能看到水珠）</li>
+          <li>跑动中不扶耳机（长镜头，不剪辑）</li>
+        </ul>
+      </div>
+      <div class="box" style="border-left:5px solid #e2452f">
+        <h3>一条反常识内容</h3>
+        <p style="font-size:13.5px">主动拍「2S 的三个缺点」：漏音、风噪、比耳夹重。用它换信任，
+        再用评论区的真实使用场景接住。这条内容的预期完播率高于所有卖点视频。</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>依据：P1 评论交叉验证——正向集中在场景，负向集中在音质</span><span>10 / 15</span></div>
+</section>
+
+<!-- 11 地面 -->
+<section class="slide">
+  <div class="kicker">Ground Activation</div>
+  <h2><span class="idx">11</span>30 场跑团 + 3 场校园：只要试戴，不要销量</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>跑团（30 场，每场 15–25 人）</h3>
+      <ul class="tight">
+        <li>提供 10 台试戴机 + 1 名教练</li>
+        <li>只做两件事：5km 陪跑、测「掉不掉」</li>
+        <li>每场产出：1 条 30 秒真实素材 + 10 条有效问卷</li>
+        <li>话术纪律：不说「最好的骨传导」，说「掉了一次算我们的」</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>校园（3 场 × 2 天）</h3>
+      <ul class="tight">
+        <li>20 人深度试戴，每人 15 分钟完整流程</li>
+        <li>主推 Air 2，2S 只做「摸一摸」的向往位</li>
+        <li>卫生动作显性化：当面消毒 + 一次性耳套（拒戴率 3/9 → 1/13）</li>
+        <li>问卷压到 9 题、2 分钟内完成</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box" style="margin-top:18px">
+    <h3>为什么校园不背销量 KPI</h3>
+    <p style="font-size:14px">校园问卷的价格意愿中位数为 <b>900 元</b>，与 1298 元差 400 元。硬推 2S 只会换来高退货与差评；
+    校园的价值是<b>验证人群假设</b>——戴眼镜组 9/11 主动要求试戴，这个信号比 3 单成交重要得多。</p>
+  </div>
+  <div class="foot"><span>执行细节与复盘：见仓库 06-校园快闪/</span><span>11 / 15</span></div>
+</section>
+
+<!-- 12 节奏 -->
+<section class="slide">
+  <div class="kicker">12-Week Roadmap</div>
+  <h2><span class="idx">12</span>十二周：三次冲刺，两次收口</h2>
+  <table>
+    <tr><th style="width:12%">周次</th><th style="width:18%">阶段</th><th>关键动作</th></tr>
+    <tr><td>W1–W2</td><td>蓄水</td><td>种子寄样、KOL 脚本定稿、站内词包与详情页上线、价格监控脚本跑起来</td></tr>
+    <tr><td>W3–W4</td><td><b>首发冲刺</b></td><td>京东 48 小时独家、抖音首播、首发日晒单激励、客服话术统一</td></tr>
+    <tr><td>W5–W6</td><td>场景爆发</td><td>半马赛事 2 场、跑团启动 12 场、三条必拍镜头集中投放</td></tr>
+    <tr><td>W7–W8</td><td><b>校园冲刺</b></td><td>3 场校园快闪、学生证通道、UGC 二次分发</td></tr>
+    <tr><td>W9–W10</td><td>大促前哨</td><td>年货节报名、跑团收尾 18 场、评价资产补齐至 500 条</td></tr>
+    <tr><td>W11–W12</td><td>复盘收口</td><td>价格回归 1298、ROI 拆解、「风噪」问题整理成产品反馈文档</td></tr>
+  </table>
+  <p style="margin-top:16px;font-size:14.5px;color:#5b6a76">节奏原则：每次冲刺后留一周做素材回收与数据复盘，不连续投三轮——连续投放会让同一批人反复看到同一支片子，频次上去、转化下来。</p>
+  <div class="foot"><span>关键路径：KOL 脚本 → 首发 → 场景素材 → 大促</span><span>12 / 15</span></div>
+</section>
+
+<!-- 13 预算 -->
+<section class="slide">
+  <div class="kicker">Budget · 500K RMB</div>
+  <h2><span class="idx">13</span>50 万怎么花</h2>
+  <table>
+    <tr><th style="width:22%">科目</th><th style="width:14%" class="num">金额（元）</th><th style="width:10%" class="num">占比</th><th>说明</th></tr>
+    <tr><td>内容与 KOL</td><td class="num">190,000</td><td class="num">38%</td><td>头部 2 位 9 万；腰部 8 位 6.4 万；素人寄样 3.6 万</td></tr>
+    <tr><td>电商与流量</td><td class="num">150,000</td><td class="num">30%</td><td>京东/天猫站内 9 万；千川 6 万</td></tr>
+    <tr><td>线下跑团与校园</td><td class="num">80,000</td><td class="num">16%</td><td>30 场跑团 5.6 万；3 场校园 2.4 万</td></tr>
+    <tr><td>赛事与场景共建</td><td class="num">50,000</td><td class="num">10%</td><td>2 场半马补给站与展位</td></tr>
+    <tr><td>物料与内容制作</td><td class="num">25,000</td><td class="num">5%</td><td>6 条视频、30 张图文、40 台试戴机折旧</td></tr>
+    <tr><td>数据与工具</td><td class="num">5,000</td><td class="num">1%</td><td>价格监控与舆情脚本自研，仅服务器与代理</td></tr>
+    <tr style="background:#f7f9fa"><td><b>合计</b></td><td class="num"><b>500,000</b></td><td class="num">100%</td><td>预留 0，所有科目含 10% 浮动空间</td></tr>
+  </table>
+  <p style="margin-top:14px;font-size:14px;color:#5b6a76">分配逻辑：内容占比最高，因为 2S 的问题不是没人知道韶音，而是<b>没人相信 1298 元值在哪</b>——这只能用证据解决，不能用流量解决。</p>
+  <div class="foot"><span>币种：人民币，含税</span><span>13 / 15</span></div>
+</section>
+
+<!-- 14 KPI -->
+<section class="slide">
+  <div class="kicker">KPI</div>
+  <h2><span class="idx">14</span>KPI 与敏感性</h2>
+  <table>
+    <tr><th style="width:26%">指标</th><th style="width:20%" class="num">12 周目标</th><th>口径</th></tr>
+    <tr><td>总曝光</td><td class="num">1,200 万</td><td>站内 + 站外内容合计</td></tr>
+    <tr><td>内容互动</td><td class="num">4.5 万</td><td>赞藏评转</td></tr>
+    <tr><td>站内搜索指数</td><td class="num">+60%</td><td>「骨传导 跑步」词包</td></tr>
+    <tr><td>加购</td><td class="num">1.8 万</td><td>京东 + 天猫 + 抖音</td></tr>
+    <tr><td>成交 GMV</td><td class="num">320 万</td><td>约 2,600 台，均价 1,230 元（含首销券）</td></tr>
+    <tr><td>投放 ROI</td><td class="num">6.4</td><td>GMV / 50 万预算</td></tr>
+    <tr><td>新客占比</td><td class="num">≥55%</td><td>首次购买韶音</td></tr>
+    <tr><td>线下试戴转化</td><td class="num">≥18%</td><td>快闪现场扫码下单率</td></tr>
+  </table>
+  <div class="box" style="margin-top:16px;border-left:5px solid #e2452f">
+    <p style="font-size:14.5px"><b>敏感性：</b>ROI 对首销券力度最敏感。券后 1198 时 ROI 6.4；
+    若下探至 1098，GMV 上升但毛利与 Pro 2 的蚕食会抵消，测算 ROI 降至 <b>5.1</b>。所以「守住 1098」不是保守，是算过账的。</p>
+  </div>
+  <div class="foot"><span>目标值为设定值，用于检验策略闭环，不是预测</span><span>14 / 15</span></div>
+</section>
+
+<!-- 15 风险 -->
+<section class="slide">
+  <div class="kicker">Risk &amp; Next Step</div>
+  <h2><span class="idx">15</span>五个风险与预案</h2>
+  <table>
+    <tr><th style="width:22%">风险</th><th style="width:30%">触发信号</th><th>预案</th></tr>
+    <tr><td>风噪口碑反噬</td><td>首月差评中「通话」占比 &gt;15%</td><td>提前准备「风噪应对指南」，把问题整理成产品反馈，不硬洗</td></tr>
+    <tr><td>小米价格战</td><td>小米 Pro 到手价跌破 599</td><td>不跟价，强化 IP57 + 12h 差异，把 Air 2 推到前台</td></tr>
+    <tr><td>自我蚕食</td><td>Pro 2 销量环比降 &gt;25%</td><td>收紧 2S 券额至 50 元，恢复价格梯度</td></tr>
+    <tr><td>线下人流不足</td><td>单场试戴 &lt;12 人</td><td>转预约制 + 跑团绑定，降低场地成本</td></tr>
+    <tr><td>内容同质化</td><td>完播率 &lt;15%</td><td>启用「主动说缺点」内容线，换真实度</td></tr>
+  </table>
+  <div class="cols" style="margin-top:20px">
+    <div class="box"><h3>下一步（两周内）</h3><ul class="tight">
+      <li>补齐九维实测数据，替换推断评分</li><li>跑满 30 天真实价格序列</li></ul></div>
+    <div class="box"><h3>本方案不做什么</h3><ul class="tight">
+      <li>不做全线价格战</li><li>不做「全能耳机」定位</li><li>不追校园销量</li></ul></div>
+  </div>
+  <div class="foot"><span>OpenRun Pro 2S · GTM 方案 · 完</span><span>15 / 15</span></div>
+</section>
+
+</body>
+</html>
