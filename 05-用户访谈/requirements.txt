@@ -1,0 +1,2 @@
+matplotlib>=3.7
+faster-whisper>=1.0.3   # 仅录音转写需要，needs_cluster.py 不需要
