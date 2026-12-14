@@ -62,7 +62,6 @@
 ## 四、目录
 
 ```
-00-面试材料/        10分钟讲法.md、Q&A预演.md、简历摘要.md
 01-竞品体验报告/    报告全文、1 页 PDF、九维雷达图、定位矩阵（+ 生成脚本）
 02-GTM方案/         15 页 deck（PDF + HTML 源）、决策记录（6 个选择的推翻条件）
 03-评论挖掘/        pipeline、真实引用表（20 条）、300 条验证样本、痛点 TOP10、词云、README（数据字典）
@@ -94,7 +93,7 @@ python 01-竞品体验报告/assets/make_positioning.py # 定位矩阵
 | 对标 | 借了什么 | 用在哪 |
 | --- | --- | --- |
 | [yanliudesign/product-teardown-skill](https://github.com/yanliudesign/product-teardown-skill)（152 stars，Principal PM 级拆解框架） | 「把产品当系统反向拆解」的 15 段结构；指标必须给到 North Star + 输入指标 + 护栏 + 盲区；风险用矩阵而不是罗列 | P1 的定位矩阵、P2 的指标三角、各项目的风险表 |
-| PM 作品集的 case study 范式（problem → role → decisions → outcome） | 每个项目先说清「我的角色与决策」，再讲结果 | 00-面试材料的讲法结构、各项目开头的「性质说明」 |
+| PM 作品集的 case study 范式（problem → role → decisions → outcome） | 每个项目先说清「我的角色与决策」，再讲结果 | 各项目开头的「性质说明」、每个决策的推翻条件 |
 | Amazon Working Backwards 的 PR/FAQ 思路 | 先写结论与对外承诺，再倒推支撑证据与 FAQ | README 的「先给结论」、P2 的定位声明与三支撑 |
 
 刻意**没做**的三件事：不做「行业趋势大全」（对 GTM 岗没有决策价值）、不做「十项全能式竞品表」（填满不等于想清）、不给没有来源的数字（宁可标「待实测」）。
@@ -113,5 +112,3 @@ python 01-竞品体验报告/assets/make_positioning.py # 定位矩阵
 ## 八、如果只有 3 分钟
 
 看这三样就够：`01-竞品体验报告/韶音运动线机会点.pdf`（一页结论）→ `02-GTM方案/OpenRunPro2S-GTM.pdf`（第 5、8、14 页：定位矩阵、价格纪律、指标三角）→ `06-校园快闪/复盘.md`（失败与意外，最能看出是不是真做过）。
-
-要面试前 30 分钟抱佛脚：`00-面试材料/10分钟讲法.md` + `Q&A预演.md` 第 1、5、11 题（数据真假、凭什么赢 FreeClip、只能做一件事）。
